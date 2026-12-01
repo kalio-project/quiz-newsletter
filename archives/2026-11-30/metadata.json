@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Ce qui change en décembre",
+  "date": "30/11/2026",
+  "img": "archives/2026-11-30/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quelle est la peine prononcée contre l'eurodéputée LFI Rima Hassan pour apologie du terrorisme ?",
+      "options": [
+        "1 an de prison ferme",
+        "6 mois de prison avec sursis",
+        "Une amende de 10 000 euros",
+        "Une peine d'inéligibilité"
+      ],
+      "correct": 1,
+      "explication": "L'eurodéputée LFI Rima Hassan a été condamnée à 6 mois de prison avec sursis pour apologie du terrorisme.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Pour quelle raison l'Estonie a-t-elle décidé de fermer ses postes-frontières avec la Russie pendant au moins 6 mois ?",
+      "options": [
+        "Pour protester contre l'invasion de l'Ukraine",
+        "Accusations de tentative d'incendie d'une usine de drones militaires près de sa capitale",
+        "En raison de désaccords commerciaux frontaliers",
+        "Pour empêcher l'entrée de migrants illégaux"
+      ],
+      "correct": 1,
+      "explication": "L’Estonie accuse la Russie d’avoir tenté d’incendier une usine de drones militaires début novembre, près de sa capitale.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Qu'est-ce qui caractérise la sécheresse en Martinique, accentuée par El Niño, depuis juin ?",
+      "options": [
+        "Il y est tombé deux fois plus de pluie que la normale.",
+        "L'île subit des températures extrêmes mais des pluies normales.",
+        "Il y est tombé deux fois moins de pluie que la normale.",
+        "Les nappes phréatiques sont surchargées."
+      ],
+      "correct": 2,
+      "explication": "La Martinique fait face à une sécheresse sans précédent, accentuée par le phénomène naturel El Niño. Depuis juin, il y est tombé deux fois moins de pluie que la normale.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quelle performance notable l'album de GTA VI a-t-il réalisée selon le Billboard 200 ?",
+      "options": [
+        "Il est devenu la première bande originale de jeu vidéo à intégrer le top 20.",
+        "Il s'est classé numéro 1 du Billboard 200, devenant la première bande originale de jeu vidéo à intégrer le top 20.",
+        "Il a battu le record du plus grand nombre d'écoutes en streaming pour une bande originale de jeu vidéo.",
+        "Il a été certifié disque de diamant en une semaine."
+      ],
+      "correct": 1,
+      "explication": "L'album de GTA VI s'empare de la première place du Billboard 200, le célèbre classement musical américain, et devient la première bande originale de jeu vidéo à intégrer le top 20.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quel est le tout premier titre mondial de l'histoire remporté par l'équipe de France de rugby ce dimanche ?",
+      "options": [
+        "La Coupe du monde de rugby",
+        "Le Tournoi des Six Nations",
+        "Le Championnat des nations",
+        "La Champions Cup"
+      ],
+      "correct": 2,
+      "explication": "L’équipe de France de rugby a remporté la première édition du Championnat des nations, marquant son tout premier titre mondial de l'histoire.",
+      "theme": "SPORT"
+    },
+    {
+      "q": "De combien d'euros nets par mois le SMIC a-t-il augmenté au 1er décembre ?",
+      "options": [
+        "1,6 €",
+        "24 €",
+        "14 €",
+        "1502 €"
+      ],
+      "correct": 1,
+      "explication": "Le SMIC passe d’environ 1 478 € à 1 502 € net par mois, soit 24 € supplémentaires.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel type d'engin roulant est désormais interdit dans certains TGV Inoui et les Intercités à partir du 13 décembre ?",
+      "options": [
+        "Les trottinettes classiques",
+        "Certains vélos (fatbikes), trottinettes encombrantes, gyropodes et hoverboards",
+        "Les fauteuils roulants électriques",
+        "Les gyroroues"
+      ],
+      "correct": 1,
+      "explication": "Sont notamment concernés les fatbikes, certaines trottinettes encombrantes, les gyropodes et les hoverboards. Les gyroroues restent autorisées.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "À partir de quelle date les lycéens et étudiants pourront-ils consulter les formations proposées sur Parcoursup cette année ?",
+      "options": [
+        "18 janvier 2027",
+        "1er décembre",
+        "17 décembre",
+        "À partir de 2028"
+      ],
+      "correct": 2,
+      "explication": "Dès le 17 décembre, les lycéens et étudiants en réorientation pourront consulter les formations proposées sur Parcoursup.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Pour quelle affaire Nicolas Sarkozy a-t-il été condamné à 5 ans de prison ferme en appel ?",
+      "options": [
+        "L'affaire Bygmalion",
+        "L'affaire des écoutes",
+        "L'affaire du financement libyen de sa campagne présidentielle de 2007",
+        "L'affaire Karachi"
+      ],
+      "correct": 2,
+      "explication": "L’ancien président de la République a été reconnu coupable d’association de malfaiteurs dans l’affaire du financement libyen de sa campagne présidentielle de 2007.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Selon les résultats provisoires des élections législatives en Espagne, quel est le nombre de sièges obtenu par le Parti populaire ?",
+      "options": [
+        "132 sièges",
+        "Plus de 176 sièges (majorité absolue)",
+        "Moins de 100 sièges",
+        "Un nombre de sièges non précisé, mais ils ont perdu."
+      ],
+      "correct": 0,
+      "explication": "Le Parti populaire, le parti de droite conservatrice, a obtenu 132 sièges, ce qui est loin de la majorité absolue.",
+      "theme": "INTERNATIONAL"
+    }
+  ]
+}
