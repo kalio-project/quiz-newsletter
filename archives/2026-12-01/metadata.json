@@ -1,0 +1,127 @@
+{
+  "titre": "🚨 Vers une alliance Ecologistes-LFI ?",
+  "date": "01/12/2026",
+  "img": "archives/2026-12-01/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel dirigeant nord-coréen est arrivé à Pékin pour sa première visite d’État en Chine ?",
+      "options": [
+        "Kim Jong-un",
+        "Kim Jong-il",
+        "Xi Jinping",
+        "Moon Jae-in"
+      ],
+      "correct": 0,
+      "explication": "Kim Jong-un est arrivé à Pékin pour une visite d'État afin d'évoquer leurs intérêts communs avec la Chine.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Combien d'enfants ukrainiens auraient été enlevés par la Russie depuis 2022 selon l'université Yale ?",
+      "options": [
+        "12 450",
+        "25 100",
+        "38 601",
+        "50 200"
+      ],
+      "correct": 2,
+      "explication": "Des chercheurs de l'université de Yale estiment à 38 601 le nombre d'enfants ukrainiens enlevés par la Russie.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quelle a été la peine prononcée contre l'ancienne jihadiste française Émilie König ?",
+      "options": [
+        "8 ans de prison",
+        "12 ans de prison",
+        "16 ans de prison",
+        "20 ans de prison"
+      ],
+      "correct": 2,
+      "explication": "Émilie König a été condamnée à 16 ans de prison pour association de malfaiteurs terroriste criminelle.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quel type de produits devrait être le plus touché par la hausse des prix de l'alimentation en 2027 ?",
+      "options": [
+        "Les produits frais et les aliments très transformés",
+        "Les laitages et les œufs",
+        "Les huiles",
+        "Le pain et les céréales"
+      ],
+      "correct": 0,
+      "explication": "Les produits frais (vulnérables aux aléas climatiques) et les aliments très transformés (énergivores) seront les plus touchés.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Dans quel zoo français un nouveau couple de pandas arrivera-t-il en janvier 2027 ?",
+      "options": [
+        "Zoo de Vincennes",
+        "Zoo de Beauval",
+        "Zoo de Thoiry",
+        "Zoo de la Palmyre"
+      ],
+      "correct": 1,
+      "explication": "Un nouveau couple de pandas (Ziyu et Xingyun) arrivera au zoo de Beauval, dans le Loir-et-Cher.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quelle performance sportive a réalisé Léon Marchand en petit bassin ?",
+      "options": [
+        "Champion du monde du 100 m papillon",
+        "Champion du monde du 200 m 4 nages avec record du monde",
+        "Champion olympique du 400 m 4 nages",
+        "Record du monde du 200 m brasse"
+      ],
+      "correct": 1,
+      "explication": "Léon Marchand est devenu champion du monde du 200 m 4 nages en petit bassin en pulvérisant son record du monde en 1'46''98.",
+      "theme": "SPORT"
+    },
+    {
+      "q": "Quelle nouvelle piste l'Institut Pasteur a-t-il présentée à l'occasion de la Journée mondiale du sida ?",
+      "options": [
+        "Un vaccin préventif universel",
+        "Stimuler des cellules immunitaires pour contrôler le virus",
+        "Un traitement par thérapie génique définitive",
+        "Une chimiothérapie ciblée"
+      ],
+      "correct": 1,
+      "explication": "L'Institut Pasteur a présenté une piste consistant à stimuler des cellules immunitaires pour aider à contrôler le VIH.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quel parti politique Marine Tondelier dirige-t-elle ?",
+      "options": [
+        "La France insoumise",
+        "Le Parti socialiste",
+        "Les Écologistes",
+        "Génération.s"
+      ],
+      "correct": 2,
+      "explication": "Marine Tondelier est la figure de file du parti Les Écologistes.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Comment Yannick Jadot a-t-il qualifié l'accord entre Les Écologistes et LFI ?",
+      "options": [
+        "Une avancée historique",
+        "Une trahison",
+        "Une clarification bienvenue",
+        "Une alliance nécessaire"
+      ],
+      "correct": 1,
+      "explication": "L'ancien candidat Yannick Jadot a dénoncé une 'trahison' et a quitté le parti pour fonder sa formation.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel secteur a initié une nouvelle journée de grève en France au début du mois de décembre ?",
+      "options": [
+        "Uniquement les transports aériens",
+        "Uniquement les enseignants",
+        "Des syndicats, fonctionnaires, salariés du privé et étudiants",
+        "Uniquement les agriculteurs"
+      ],
+      "correct": 2,
+      "explication": "Plusieurs organisations syndicales, les fonctionnaires, des salariés du privé et des étudiants étaient appelés à se mobiliser.",
+      "theme": "SOCIÉTÉ"
+    }
+  ]
+}
