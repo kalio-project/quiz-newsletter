@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Le nombre de personnes pauvres en France a bondi en 20 ans",
+  "date": "03/12/2026",
+  "img": "archives/2026-12-03/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel homme politique a assuré qu'il serait \"probablement\" capable de battre Marine Le Pen s'il pouvait se présenter en 2027 ?",
+      "options": [
+        "Raphaël Glucksmann",
+        "Emmanuel Macron",
+        "Karim Bouamrane",
+        "Jordan Bardella"
+      ],
+      "correct": 1,
+      "explication": "Dans un entretien accordé au magazine Time, Emmanuel Macron a affirmé qu'il serait probablement capable de battre Marine Le Pen.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel maire socialiste a retiré sa candidature à la présidentielle pour soutenir Raphaël Glucksmann ?",
+      "options": [
+        "Karim Bouamrane",
+        "Olivier Faure",
+        "Hidalgo Anne",
+        "Benoît Hamon"
+      ],
+      "correct": 0,
+      "explication": "Karim Bouamrane, le maire de Saint-Ouen, a annoncé son soutien à Raphaël Glucksmann.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Combien de personnes ont été déclarées mortes par les autorités népalaises après l'inondation du 26 août ?",
+      "options": [
+        "1 451",
+        "3 915",
+        "5 500",
+        "623"
+      ],
+      "correct": 1,
+      "explication": "3 915 personnes portées disparues ont finalement été déclarées mortes par les autorités.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel streameur a été placé en garde à vue pour des faits de \"violences volontaires aggravées\" envers son ex-compagne ?",
+      "options": [
+        "Inogxtag",
+        "Squeezie",
+        "Fugu",
+        "Kameto"
+      ],
+      "correct": 2,
+      "explication": "Le streameur Fugu a été placé en garde à vue suite aux dénonciations de la streameuse Helydia.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quelle compétition Léon Marchand a-t-il remportée en battant un nouveau record du monde ?",
+      "options": [
+        "100 m nage libre",
+        "200 m papillon en petit bassin",
+        "400 m 4 nages",
+        "50 m brasse"
+      ],
+      "correct": 1,
+      "explication": "Léon Marchand a été sacré champion du monde du 200 m papillon en petit bassin avec un nouveau record.",
+      "theme": "SPORT"
+    },
+    {
+      "q": "Quel télescope spatial a permis de réaliser la nouvelle carte animée de la Voie lactée dévoilée ce mercredi ?",
+      "options": [
+        "James Webb",
+        "Hubble",
+        "Gaïa",
+        "Euclid"
+      ],
+      "correct": 2,
+      "explication": "La plus belle carte animée de la Voie lactée a été réalisée grâce au télescope spatial européen Gaïa.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Combien de personnes pauvres la France compte-t-elle selon le rapport de l'Observatoire des inégalités ?",
+      "options": [
+        "3,2 millions",
+        "5,6 millions",
+        "7,1 millions",
+        "1,3 million"
+      ],
+      "correct": 1,
+      "explication": "La France compte 5,6 millions de personnes pauvres, soit 8,8 % de la population, un niveau record depuis 20 ans.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel est le seuil de pauvreté mensuel pour une personne seule après prestations sociales selon l'article ?",
+      "options": [
+        "900 euros",
+        "1 114 euros",
+        "1 350 euros",
+        "1 500 euros"
+      ],
+      "correct": 1,
+      "explication": "Pour être considérée comme pauvre, une personne seule doit vivre avec moins de 1 114 euros par mois.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quelle part des personnes pauvres a moins de 30 ans en France ?",
+      "options": [
+        "Un quart",
+        "Une sur trois",
+        "Une sur deux",
+        "Quatre sur cinq"
+      ],
+      "correct": 2,
+      "explication": "Les jeunes sont particulièrement concernés : une personne pauvre sur deux a moins de 30 ans.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quelle température moyenne estimée fait de 2026 l'année la plus chaude jamais enregistrée en France ?",
+      "options": [
+        "13,5 °C",
+        "14,2 °C",
+        "14,5 °C",
+        "15 °C"
+      ],
+      "correct": 3,
+      "explication": "La température moyenne estimée pour 2026 est de 15 °C selon Météo-France.",
+      "theme": "ENVIRONNEMENT"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Pourquoi Xi Jinping a-t-il accueilli Kim Jong-un ?",
+  "date": "02/12/2026",
+  "img": "archives/2026-12-02/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quelle action judiciaire a entreprise Jordan Bardella suite aux révélations de Mediapart concernant des messages antisémites ?",
+      "options": [
+        "Il a déposé une plainte pour diffamation",
+        "Il a ouvert une enquête interne au Rassemblement National",
+        "Il a porté plainte, ce qui a mené à l'ouverture d'une enquête pour faux et usage de faux",
+        "Il a saisi le Conseil constitutionnel"
+      ],
+      "correct": 2,
+      "explication": "Une enquête pour faux et usage de faux a été ouverte après une plainte de Jordan Bardella concernant ces messages de 2013 qu'il dément avoir écrits.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "D'où était partie l'embarcation de migrants qui a fait naufrage au large de la Mauritanie, causant la mort de plus de 100 personnes ?",
+      "options": [
+        "Du Maroc",
+        "Du Sénégal",
+        "De la Libye",
+        "De la Tunisie"
+      ],
+      "correct": 1,
+      "explication": "La pirogue était partie du Sénégal pour tenter de rejoindre les Îles Canaries en Espagne.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel phénomène climatique et environnemental a aggravé la situation en Amazonie brésilienne en novembre, provoquant un record de foyers d'incendie ?",
+      "options": [
+        "La tempête Ciaran",
+        "Une grave sécheresse accentuée par El Niño",
+        "Une vague de froid polaire",
+        "Des éruptions volcaniques"
+      ],
+      "correct": 1,
+      "explication": "Une grave sécheresse, accentuée par le phénomène climatique El Niño, a favorisé la propagation des feux en Amazonie.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quel pays a vu trois de ses lieux de culte chrétiens attaqués par des colons israéliens dans la nuit de lundi à mardi ?",
+      "options": [
+        "Le Liban",
+        "La Jordanie",
+        "La Cisjordanie occupée",
+        "La Syrie"
+      ],
+      "correct": 2,
+      "explication": "Trois lieux de culte chrétiens de Cisjordanie occupée ont été attaqués par des colons israéliens.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Qu'a reconnu sous serment Jensen Huang, le patron de Nvidia ?",
+      "options": [
+        "Que son entreprise allait quitter le marché américain",
+        "Que des puces de son entreprise avaient été détournées vers la Chine",
+        "Qu'il avait fourni des informations confidentielles à des espions",
+        "Que ses produits contenaient des failles de sécurité volontaires"
+      ],
+      "correct": 1,
+      "explication": "Jensen Huang a reconnu sous serment que des puces de Nvidia avaient été détournées vers la Chine malgré les restrictions.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quel artiste est arrivé en tête du Spotify Wrapped 2024 en tant qu'artiste le plus écouté en France pour la sixième année consécutive ?",
+      "options": [
+        "Ninho",
+        "Werenoi",
+        "Jul",
+        "Disiz"
+      ],
+      "correct": 2,
+      "explication": "Le rappeur Jul reste l'artiste le plus écouté en France pour la sixième année consécutive.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quelle nouvelle proposition de loi concernant les animaux de compagnie a été adoptée par les députés ce mardi ?",
+      "options": [
+        "L'interdiction totale de posséder des NACS (nouveaux animaux de compagnie)",
+        "L'interdiction de la vente de chiens et de chats dans les foires et salons",
+        "L'obligation de stériliser tous les chats domestiques",
+        "L'interdiction des animaux domestiques dans les copropriétés"
+      ],
+      "correct": 1,
+      "explication": "Une proposition de loi pour interdire la vente de chiens et de chats dans les foires et salons consacrés aux animaux a été adoptée.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel était le statut protocolaire marquant de la visite de Kim Jong-un en Chine ?",
+      "options": [
+        "Une visite éclair secrète",
+        "Une visite d'État, le niveau protocolaire le plus élevé",
+        "Une simple participation à un sommet international",
+        "Une visite touristique non officielle"
+      ],
+      "correct": 1,
+      "explication": "Il s'agit d'une visite d'État, le niveau protocolaire le plus élevé, une première depuis plus de 40 ans pour un dirigeant nord-coréen en Chine.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Avec quel autre pays la Corée du Nord s'est-elle particulièrement rapprochée ces dernières années en signant un pacte de défense mutuelle en 2024 ?",
+      "options": [
+        "L'Iran",
+        "La Russie",
+        "La Corée du Sud",
+        "Les États-Unis"
+      ],
+      "correct": 1,
+      "explication": "La Corée du Nord s'est rapprochée de la Russie, envoyant notamment des soldats en échange d'une aide militaire et technologique, et signant un pacte de défense.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Selon le rapport de l'Observatoire des inégalités publié en 2024, combien de personnes vivaient sous le seuil de pauvreté en France hexagonale ?",
+      "options": [
+        "3,2 millions",
+        "5,6 millions",
+        "8,1 millions",
+        "10,4 millions"
+      ],
+      "correct": 1,
+      "explication": "En 2024, 5,6 millions de personnes vivaient sous le seuil de pauvreté en France hexagonale, un record.",
+      "theme": "ÉCONOMIE"
+    }
+  ]
+}
