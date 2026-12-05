@@ -1,0 +1,127 @@
+{
+  "titre": "🚨 Pourquoi l’IA pourrait faire basculer l’économie",
+  "date": "04/12/2026",
+  "img": "archives/2026-12-04/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel était l'écart de salaire moyen entre les femmes et les hommes dans le secteur privé en équivalent temps-plein en 2024 selon l'Insee ?",
+      "options": [
+        "5,4 %",
+        "13,2 %",
+        "18,5 %",
+        "21,0 %"
+      ],
+      "correct": 1,
+      "explication": "En 2024, les femmes gagnaient en moyenne 13,2 % de moins que les hommes, en équivalent temps-plein dans le secteur privé, selon l'Insee.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Où le convoi de Jordan Bardella a-t-il été bloqué par une cinquantaine de personnes ?",
+      "options": [
+        "En Martinique",
+        "En Guadeloupe",
+        "À La Réunion",
+        "En Guyane"
+      ],
+      "correct": 1,
+      "explication": "Le convoi de Jordan Bardella a été bloqué en Guadeloupe alors qu'il se rendait dans les locaux de la chaîne Guadeloupe la Première.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel militant écologiste et propalestinien suédois a été expulsé de France ce vendredi ?",
+      "options": [
+        "Greta Thunberg",
+        "Andreas Malm",
+        "Svante Thunberg",
+        "Björn Lomborg"
+      ],
+      "correct": 1,
+      "explication": "Le militant écologiste et propalestinien suédois Andreas Malm a été expulsé ce vendredi après son arrestation à Paris.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quel député LFI a annoncé le dépôt d'une proposition de loi visant à instaurer le droit de vote dès 16 ans ?",
+      "options": [
+        "Louis Boyard",
+        "Manuel Bompard",
+        "Mathilde Panot",
+        "Adrien Quatennens"
+      ],
+      "correct": 0,
+      "explication": "C'est le député LFI Louis Boyard qui a annoncé le dépôt d'une proposition de loi pour abaisser l'âge du droit de vote à 16 ans.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Combien de personnes sont mortes dans un incendie sur un site militaire nucléaire en Russie ce jeudi ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Cinq",
+        "Dix"
+      ],
+      "correct": 2,
+      "explication": "Cinq personnes sont mortes dans un incendie sur un site militaire nucléaire en Russie suite à une explosion d'une charge de poudre.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Dans quel pays des archéologues ont-ils découvert deux tombes royales mayas vieilles de plus de 1 500 ans ?",
+      "options": [
+        "Le Mexique",
+        "Le Honduras",
+        "Le Guatemala",
+        "Le Belize"
+      ],
+      "correct": 2,
+      "explication": "Ces deux tombes royales mayas inédites ont été découvertes au Guatemala.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Où Céline Dion a-t-elle annoncé se produire les 8 et 9 juillet prochains ?",
+      "options": [
+        "À Paris",
+        "À Londres",
+        "À Montréal",
+        "À Bruxelles"
+      ],
+      "correct": 1,
+      "explication": "Céline Dion a annoncé deux concerts à Londres, au Royaume-Uni, dans le cadre du festival BST de Hyde Park.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quelle résolution les députés ont-ils adoptée à l'unanimité concernant le cancer du sein ?",
+      "options": [
+        "Son interdiction totale",
+        "Sa reconnaissance en tant que maladie professionnelle",
+        "L'obligation d'un dépistage annuel gratuit",
+        "L'augmentation du budget de la recherche"
+      ],
+      "correct": 1,
+      "explication": "Les députés ont adopté une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quelle agence américaine est à l'origine des inquiétudes concernant les menaces de l'IA sur les systèmes cryptographiques ?",
+      "options": [
+        "La CIA",
+        "Le FBI",
+        "La NSA",
+        "La NASA"
+      ],
+      "correct": 2,
+      "explication": "C'est la NSA, l'agence américaine spécialisée dans le renseignement et la cybersécurité, qui a émis cette alerte.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quel pourcentage approximatif de capitalisation le marché des cryptomonnaies a-t-il perdu en 24 heures lors de la chute du bitcoin ?",
+      "options": [
+        "50 milliards de dollars",
+        "100 milliards de dollars",
+        "200 milliards de dollars",
+        "500 milliards de dollars"
+      ],
+      "correct": 2,
+      "explication": "Selon CoinGecko, le marché a perdu 200 milliards de dollars de capitalisation en seulement 24 heures lors de cette baisse.",
+      "theme": "ÉCONOMIE"
+    }
+  ]
+}
