@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Les annonces du gouvernement pour les lycéens et étudiants",
+  "date": "07/12/2026",
+  "img": "archives/2026-12-07/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel événement historique concernant l'armée américaine a eu lieu aux États-Unis impliquant Nidal Hasan ?",
+      "options": [
+        "Il a été gracié par le président",
+        "Il a été exécuté par un peloton d'exécution, une première depuis 1945",
+        "Il s'est évadé d'une prison militaire de haute sécurité",
+        "Il a entamé une grève de la faim médiatisée"
+      ],
+      "correct": 1,
+      "explication": "Nidal Hasan a été exécuté par un peloton d'exécution de l'armée américaine, ce qui constitue une première depuis 1945.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Pourquoi les parents de Morgane, décédée à l'âge de 28 ans à Grenoble, ont-ils porté plainte contre le Samu ?",
+      "options": [
+        "Pour non-respect du secret médical",
+        "Pour homicide involontaire après qu'aucun secours n'a été envoyé malgré un appel d'une heure",
+        "Pour surfacturation des services d'urgence",
+        "Pour refus de prescription de médicaments essentiels"
+      ],
+      "correct": 1,
+      "explication": "Les parents ont porté plainte pour homicide involontaire suite au décès de Morgane d'une embolie pulmonaire, aucun secours n'ayant été envoyé malgré un appel de plus d'une heure.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Que s'est-il passé concernant l'affaire du vol Malaysia Airlines MH370 disparu en 2014 ?",
+      "options": [
+        "L'épave complète a été retrouvée au fond de l'océan Atlantique",
+        "Les boîtes noires ont été analysées à Paris",
+        "Les recherches dans l'océan Indien ont repris pour une durée de 60 jours",
+        "Un rapport officiel a innocenté la compagnie aérienne"
+      ],
+      "correct": 2,
+      "explication": "Les recherches pour retrouver l'avion ont repris de manière intermittente dans l'océan Indien, menées par un navire de la compagnie Ocean Infinity.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel montant le gouvernement français prévoit-il d'investir sur 5 ans pour adapter le pays au changement climatique ?",
+      "options": [
+        "10 milliards d'euros",
+        "50 milliards d'euros",
+        "100 milliards d'euros",
+        "500 millions d'euros"
+      ],
+      "correct": 1,
+      "explication": "Le gouvernement prévoit d'investir 50 milliards d'euros sur 5 ans pour adapter la France au changement climatique.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quel célèbre tueur en série français est mort en prison à l'âge de 67 ans ?",
+      "options": [
+        "Guy Georges",
+        "Michel Fourniret",
+        "Francis Heaulme",
+        "Patrice Alègre"
+      ],
+      "correct": 2,
+      "explication": "Le tueur en série Francis Heaulme est mort en prison à 67 ans, après avoir été condamné pour 11 meurtres.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quel événement sportif opposant des créateurs de contenu aura lieu le 22 mai à Bordeaux ?",
+      "options": [
+        "Le GP Explorer",
+        "Le \"Crunch Creator\", un match de rugby",
+        "Un tournoi de football caritatif",
+        "Une course de bateaux connectés"
+      ],
+      "correct": 1,
+      "explication": "Il s'agit de la 2e édition du \"Crunch Creator\", un match de rugby entre créateurs de contenu.",
+      "theme": "SPORT"
+    },
+    {
+      "q": "Combien de promesses de dons le Téléthon a-t-il récoltées pour sa 40e édition ?",
+      "options": [
+        "45,2 millions d'euros",
+        "62,5 millions d'euros",
+        "83,8 millions d'euros",
+        "110 millions d'euros"
+      ],
+      "correct": 2,
+      "explication": "Le Téléthon a récolté 83,8 millions d'euros de promesses de dons pour sa 40e édition.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quelles mesures le Premier ministre Sébastien Lecornu a-t-il annoncées concernant les classes de seconde ?",
+      "options": [
+        "La suppression des notes chiffrées",
+        "La limitation à 28 élèves par classe progressive d'ici 2028",
+        "L'obligation de porter un uniforme scolaire",
+        "La réduction du temps scolaire à 4 jours par semaine"
+      ],
+      "correct": 1,
+      "explication": "Le gouvernement prévoit de limiter les classes de seconde à 28 élèves dans 50 % des établissements en 2027, puis dans tous les établissements en 2028.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quelle modification est prévue concernant les bourses étudiantes annoncées par le gouvernement ?",
+      "options": [
+        "Elles seront supprimées au profit d'un prêt universel",
+        "Elles seront indexées sur l'inflation et leur accès sera élargi",
+        "Elles seront remplacées par des bons d'achat alimentaires",
+        "Leur montant sera fixé par chaque université de façon autonome"
+      ],
+      "correct": 1,
+      "explication": "Les bourses étudiantes seraient désormais indexées sur l'inflation et l'accès serait élargi à environ 100 000 étudiants supplémentaires.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quelle ONG est mobilisée depuis 2024 pour répondre à la crise humanitaire et aux inondations à Gaza ?",
+      "options": [
+        "Médecins Sans Frontières",
+        "La Croix-Rouge",
+        "Solidarités International",
+        "Action contre la Faim"
+      ],
+      "correct": 2,
+      "explication": "L'ONG Solidarités International est mobilisée dans la région pour assurer la production et la distribution d'eau potable, l'assainissement et l'hébergement.",
+      "theme": "INTERNATIONAL"
+    }
+  ]
+}
