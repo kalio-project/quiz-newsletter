@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Marine Le Pen inéligible ?",
+  "date": "08/12/2026",
+  "img": "archives/2026-12-08/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel parti a remporté une élection en Saxe-Anhalt, permettant à l'extrême droite de diriger une région allemande pour la première fois depuis 1945 ?",
+      "options": [
+        "La CDU",
+        "L'AfD",
+        "Le SPD",
+        "Les Verts"
+      ],
+      "correct": 1,
+      "explication": "L'AfD a remporté la région en Saxe-Anhalt avec l'élection de son candidat Ulrich Siegmund.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Combien d'hommes ont été interpellés en France pour avoir commandé en ligne des vidéos en direct de viols et de torture d'enfants aux Philippines ?",
+      "options": [
+        "4",
+        "8",
+        "14",
+        "26"
+      ],
+      "correct": 2,
+      "explication": "14 hommes âgés de 30 à 72 ans ont été interpellés en France dans le cadre de cette affaire.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quelle élue locale a été agressée devant chez elle à Clichy le 2 décembre ?",
+      "options": [
+        "Marine Le Pen",
+        "Julie Martinez",
+        "Anaïs Enyime",
+        "Olivia Wilde"
+      ],
+      "correct": 1,
+      "explication": "Julie Martinez, élue PS de l'opposition à Clichy, a été agressée devant chez elle.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Dans quel pays la créatrice de contenu française Anaïs Enyime (La Douce) a-t-elle été arrêtée dans un aéroport ?",
+      "options": [
+        "Aux Philippines",
+        "Au Kazakhstan",
+        "Au Nigeria",
+        "En Allemagne"
+      ],
+      "correct": 1,
+      "explication": "Anaïs Enyime a été arrêtée dans un aéroport au Kazakhstan et affirme avoir subi des insultes racistes.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel est le nom du télescope de la Nasa dont les premières images ont été dévoilées récemment ?",
+      "options": [
+        "James Webb",
+        "Hubble",
+        "Roman",
+        "Kepler"
+      ],
+      "correct": 2,
+      "explication": "La Nasa a dévoilé les premières images du télescope Roman, envoyé dans l'espace en août dernier.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quel film arrive en tête des nominations des Golden Globes 2027 avec 9 nominations ?",
+      "options": [
+        "L'Odyssée de Christopher Nolan",
+        "La Bola Negra",
+        "L'Invitation",
+        "Avatar 3"
+      ],
+      "correct": 0,
+      "explication": "“L’Odyssée” de Christopher Nolan arrive en tête des nominations des Golden Globes 2027 avec 9 nominations.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quel pays a déclaré s'être officiellement débarrassé d'Ebola après 42 jours sans nouveau cas ?",
+      "options": [
+        "La République démocratique du Congo",
+        "Le Nigeria",
+        "Les Philippines",
+        "Le Kazakhstan"
+      ],
+      "correct": 1,
+      "explication": "Le Nigeria a déclaré s'être officiellement débarrassé d'Ebola après le délai de 42 jours fixé par l'OMS.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quelle est la peine d'inéligibilité prononcée en appel contre Marine Le Pen qui pose question pour sa participation potentielle en 2027 ?",
+      "options": [
+        "Une interdiction définitive",
+        "Une peine d'inéligibilité actuellement suspendue par un pourvoi en cassation",
+        "Une inéligibilité levée par le Parlement européen",
+        "Une peine purgée en totalité"
+      ],
+      "correct": 1,
+      "explication": "Sa peine d'inéligibilité est actuellement suspendue puisqu'elle a formé un pourvoi en cassation.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quelle ONG est mobilisée depuis 2024 pour répondre à la crise humanitaire et aux inondations à Gaza ?",
+      "options": [
+        "Médecins Sans Frontières",
+        "Solidarités International",
+        "Croix-Rouge française",
+        "Secours Populaire"
+      ],
+      "correct": 1,
+      "explication": "L’ONG SOLIDARITÉS INTERNATIONAL est mobilisée depuis 2024 dans la région pour l'eau potable, l'assainissement et l'hébergement.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel Premier ministre français a récemment utilisé l'article 49.3 de la Constitution, mentionné dans l'actualité ?",
+      "options": [
+        "Gabriel Attal",
+        "Michel Barnier",
+        "Sébastien Lecornu",
+        "Élisabeth Borne"
+      ],
+      "correct": 2,
+      "explication": "Le texte mentionne que Sébastien Lecornu vient d’utiliser le 49.3.",
+      "theme": "POLITIQUE FR"
+    }
+  ]
+}
