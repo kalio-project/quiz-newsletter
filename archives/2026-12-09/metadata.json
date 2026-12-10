@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Allemagne : l'extrême droite à la tête d'une région",
+  "date": "09/12/2026",
+  "img": "archives/2026-12-09/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel pays est concerné par la plainte visant OpenAI pour avoir prétendument aidé l'auteure d'une tuerie ?",
+      "options": [
+        "Les États-Unis",
+        "Le Canada",
+        "La France",
+        "L'Allemagne"
+      ],
+      "correct": 1,
+      "explication": "Le mari d'une victime a porté plainte au Canada, accusant OpenAI d'avoir laissé ChatGPT aider l'auteure d'une tuerie de 8 morts.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quelle épidémie frappe actuellement la République démocratique du Congo (RDC) selon l'ONU ?",
+      "options": [
+        "Le choléra",
+        "Ebola",
+        "La dengue",
+        "Le paludisme"
+      ],
+      "correct": 1,
+      "explication": "L'épidémie d'Ebola (souche Bundibugyo) fait en moyenne une victime toutes les 30 minutes en RDC.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Combien de nouveaux réacteurs nucléaires EPR2 Emmanuel Macron a-t-il annoncé de construire d'ici à 2050 ?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "correct": 2,
+      "explication": "Emmanuel Macron a annoncé la construction de 8 nouveaux réacteurs nucléaires EPR2, qui s'ajoutent aux 6 déjà programmés.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quel personnage historique figurera sur les pièces de 1, 2 et 5 centimes à partir de 2027 en France ?",
+      "options": [
+        "Napoléon Bonaparte",
+        "Charles de Gaulle",
+        "Victor Hugo",
+        "Jean Jaurès"
+      ],
+      "correct": 2,
+      "explication": "Le visage de Marianne sera remplacé par celui de Victor Hugo sur les petites pièces de monnaie dès 2027.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quelle avancée médicale majeure a été réalisée pour la première fois en France au CHRU de Tours ?",
+      "options": [
+        "Une greffe de visage",
+        "Un implant contre la surdité totalement invisible",
+        "Un cœur artificiel autonome",
+        "Une prothèse de jambe connectée par la pensée"
+      ],
+      "correct": 1,
+      "explication": "Un implant contre la surdité totalement invisible, se rechargeant par induction à travers la peau, a été posé sur une patiente de 31 ans.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quel parti d'extrême droite a pris pour la première fois la tête d'une région en Allemagne ?",
+      "options": [
+        "L'Alternative pour l'Allemagne (AfD)",
+        "Le Front National",
+        "Le NPD",
+        "La Ligue du Nord"
+      ],
+      "correct": 0,
+      "explication": "L'AfD a pris le pouvoir en Saxe-Anhalt grâce à l'élection d'Ulrich Siegmund à la tête du gouvernement régional.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Dans quelle région allemande l'AfD a-t-elle accédé au pouvoir régional ?",
+      "options": [
+        "La Bavière",
+        "La Saxe-Anhalt",
+        "La Rhénanie-du-Nord-Westphalie",
+        "Le Bade-Wurtemberg"
+      ],
+      "correct": 1,
+      "explication": "L'AfD a recueilli près de 44 % des voix en Saxe-Anhalt, dans l'est de l'Allemagne.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel slogan l'AfD souhaite-t-elle notamment utiliser pour modifier les programmes d'histoire dans les écoles ?",
+      "options": [
+        "Moins de Bismarck, plus d'Hitler",
+        "Moins d'Hitler, plus de Bismarck",
+        "L'Allemagne aux Allemands",
+        "Ordre et tradition"
+      ],
+      "correct": 1,
+      "explication": "L'AfD souhaite modifier les programmes d'histoire avec le slogan « Moins d'Hitler, plus de Bismarck ».",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel phénomène climatique de l'Arctique a atteint un niveau record de réduction selon un rapport de 2026 ?",
+      "options": [
+        "La température moyenne de l'eau",
+        "L'étendue maximale de la banquise en hiver",
+        "La fonte des icebergs côtiers",
+        "La salinité de l'océan"
+      ],
+      "correct": 1,
+      "explication": "En 2026, l'étendue maximale de la banquise arctique pendant l'hiver a atteint 14,29 millions de km², un niveau historiquement bas.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quel terme fait partie des recherches Google ayant connu la plus forte progression en France en 2026 parmi les propositions ?",
+      "options": [
+        "TikTok",
+        "GTA VI",
+        "Élection US",
+        "Cryptomonnaie"
+      ],
+      "correct": 1,
+      "explication": "Les termes « Coupe du Monde », « Six-seven », ou encore « GTA VI » font partie des recherches Google ayant explosé en France en 2026.",
+      "theme": "TECH / SCIENCE"
+    }
+  ]
+}
