@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Netanyahu n’est plus au pouvoir : que va changer son successeur ?",
+  "date": "11/12/2026",
+  "img": "archives/2026-12-11/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quelle est la date prévue pour l'examen du pourvoi en cassation de Marine Le Pen ?",
+      "options": [
+        "1er mars 2027",
+        "4 mars",
+        "18 avril 2027",
+        "1er mai 2027"
+      ],
+      "correct": 1,
+      "explication": "L'examen du pourvoi en cassation de Marine Le Pen est prévu le 4 mars.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Quel Premier ministre français est resté en poste après le rejet des motions de censure sur le budget de la Sécurité sociale ?",
+      "options": [
+        "Gabriel Attal",
+        "Michel Barnier",
+        "Sébastien Lecornu",
+        "Jordan Bardella"
+      ],
+      "correct": 2,
+      "explication": "Sébastien Lecornu reste Premier ministre après le rejet des motions de censure.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel jeu vidéo a été élu meilleur jeu de l'année aux Game Awards 2026 ?",
+      "options": [
+        "Clair Obscur : Expedition 33",
+        "Elden Ring 2",
+        "GTA VI",
+        "The Legend of Zelda"
+      ],
+      "correct": 2,
+      "explication": "GTA VI a été élu meilleur jeu vidéo de l’année aux Game Awards 2026.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quelle a été la baisse de fréquentation de Wikipédia en France en 2026, très probablement due à l'essor de l'IA ?",
+      "options": [
+        "Environ 10 %",
+        "Environ 25 %",
+        "Environ 40 %",
+        "Environ 50 %"
+      ],
+      "correct": 1,
+      "explication": "La fréquentation de Wikipédia a chuté d'environ 25 % en 2026 en France.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quel nouveau traitement préventif contre le VIH la Haute autorité de santé a-t-elle proposé de rembourser ?",
+      "options": [
+        "Le lénacapavir",
+        "La PrEP classique",
+        "Le Truvada",
+        "Le dolutégravir"
+      ],
+      "correct": 0,
+      "explication": "La Haute autorité de santé a proposé le remboursement du lénacapavir, un traitement préventif s'injectant tous les 6 mois.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Qui a succédé à Benjamin Netanyahu au poste de Premier ministre d'Israël ?",
+      "options": [
+        "Yair Lapid",
+        "Benny Gantz",
+        "Gadi Eisenkot",
+        "Isaac Herzog"
+      ],
+      "correct": 2,
+      "explication": "Gadi Eisenkot a succédé à Benjamin Netanyahu après un vote de confiance de la Knesset.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Combien de temps Benjamin Netanyahu aura-t-il cumulé au pouvoir en Israël ?",
+      "options": [
+        "10 ans",
+        "15 ans",
+        "19 ans",
+        "25 ans"
+      ],
+      "correct": 2,
+      "explication": "Benjamin Netanyahu n’est plus Premier ministre d’Israël, après 19 ans cumulés au pouvoir.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel député LFI a été condamné à deux ans de prison avec sursis et une inéligibilité d'un an pour publication de documents privés ?",
+      "options": [
+        "Manuel Bompard",
+        "Sébastien Delogu",
+        "Louis Boyard",
+        "Thomas Portes"
+      ],
+      "correct": 1,
+      "explication": "Le député LFI Sébastien Delogu a été condamné pour avoir publié des documents privés sur un chef d'entreprise.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "À quel âge est décédée Ginette Kolinka, l'une des dernières survivantes d'Auschwitz-Birkenau ?",
+      "options": [
+        "95 ans",
+        "98 ans",
+        "101 ans",
+        "103 ans"
+      ],
+      "correct": 2,
+      "explication": "Ginette Kolinka est décédée mercredi à l'âge de 101 ans.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel événement climatique récent aggrave la crise humanitaire à Gaza selon l'ONG Solidarités International ?",
+      "options": [
+        "Une canicule intense",
+        "Des inondations",
+        "Une tempête de sable",
+        "Un séisme"
+      ],
+      "correct": 1,
+      "explication": "À Gaza, après 3 ans de crise, les récentes inondations aggravent encore des conditions de vie déjà désastreuses.",
+      "theme": "INTERNATIONAL"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Présidentielle 2027 : pourquoi les dates font débat ?",
+  "date": "10/12/2026",
+  "img": "archives/2026-12-10/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Combien de lycéens ont été définitivement exclus pour violences depuis mi-septembre, selon le ministre de l'Éducation nationale ?",
+      "options": [
+        "500",
+        "1 000",
+        "3 000",
+        "5 000"
+      ],
+      "correct": 1,
+      "explication": "1 000 lycéens ont été définitivement exclus de leur établissement pour des violences commises depuis le début du mouvement lycéen mi-septembre.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel événement historique Ginette Kolinka a-t-elle survécu, devenant passeuse de mémoire ?",
+      "options": [
+        "Le camp d'Auschwitz-Birkenau",
+        "Le ghetto de Varsovie",
+        "Le camp de Buchenwald",
+        "La rafle du Vel d'Hiv"
+      ],
+      "correct": 0,
+      "explication": "Ginette Kolinka était l'une des dernières rescapées d'Auschwitz-Birkenau et passeuse de la mémoire de la Shoah.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Pourquoi des écoles et universités dans l'ouest de l'Iran ont-elles fermé jusqu'au 21 décembre ?",
+      "options": [
+        "À cause d'une épidémie",
+        "Pour des raisons sanitaires liées aux inondations",
+        "Afin de réaliser des économies d'énergie face à une pénurie",
+        "En raison de mouvements de grève générale"
+      ],
+      "correct": 2,
+      "explication": "Les établissements ferment pour réaliser des économies d'énergie, le pays faisant face à une pénurie aggravée par la guerre.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel est l'objectif principal de la création de l'euro numérique d'ici 2029 ?",
+      "options": [
+        "Remplacer entièrement les pièces et les billets",
+        "Proposer une alternative aux systèmes de paiement américains Mastercard et Visa",
+        "Permettre de payer uniquement en cryptomonnaie",
+        "Lutter contre l'inflation en Europe"
+      ],
+      "correct": 1,
+      "explication": "L'euro numérique vise à proposer une alternative aux systèmes de paiement américains Mastercard et Visa pour payer en magasin ou en ligne.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Qui a été élu personnalité de l'année 2026 par le magazine Time pour son travail sur l'intelligence artificielle ?",
+      "options": [
+        "Sam Altman",
+        "Elon Musk",
+        "Dario Amodei",
+        "Demis Hassabis"
+      ],
+      "correct": 2,
+      "explication": "Dario Amodei, créateur de l'IA Claude et patron d'Anthropic, a été élu personnalité de l'année 2026 par le magazine Time.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Dans quel lieu insolite l'astronaute Anil Menon a-t-il couru un marathon en 3 h 47 ?",
+      "options": [
+        "Dans la Station spatiale internationale",
+        "Sur la Lune",
+        "Dans un centre d'entraînement sous-marin",
+        "Sur un vol en gravité zéro"
+      ],
+      "correct": 0,
+      "explication": "L'astronaute américain Anil Menon a couru un marathon sur un tapis de course à bord de la Station spatiale internationale.",
+      "theme": "SPORT"
+    },
+    {
+      "q": "Quelle nouvelle mesure l'Agence nationale de sécurité du médicament incite-t-elle à prendre pour lutter contre la soumission chimique ?",
+      "options": [
+        "Interdire la vente de certains somnifères",
+        "Rendre certains médicaments plus détectables lorsqu'ils sont dilués dans une boisson",
+        "Imposer une ordonnance sécurisée pour tous les psychotropes",
+        "Créer un test salivaire universel en pharmacie"
+      ],
+      "correct": 1,
+      "explication": "Les laboratoires sont incités à rendre certains médicaments plus détectables pour que les victimes puissent les repérer dans leur boisson.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quelles sont les dates actuellement envisagées par le gouvernement pour le premier et le second tour de l'élection présidentielle ?",
+      "options": [
+        "11 et 25 avril",
+        "18 avril et 2 mai",
+        "25 avril et 9 mai",
+        "4 et 18 avril"
+      ],
+      "correct": 1,
+      "explication": "Les dates proposées par le gouvernement sont le 18 avril pour le premier tour et le 2 mai pour le second.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Pourquoi le choix de la date du second tour de la présidentielle (prévu le 2 mai) fait-il débat ?",
+      "options": [
+        "Il tombe le jour de Pâques",
+        "Il a lieu le lendemain du 1er mai, jour de la fête des travailleurs et de manifestations",
+        "Il coïncide avec les vacances de la zone B",
+        "Il se déroule un samedi pour toute la France"
+      ],
+      "correct": 1,
+      "explication": "Le second tour est prévu le lendemain du 1er mai, journée marquée par de traditionnelles manifestations syndicales.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quelle ONG apporte son soutien et alerte sur la situation humanitaire à Gaza après des inondations ?",
+      "options": [
+        "Médecins Sans Frontières",
+        "Solidarités International",
+        "La Croix-Rouge",
+        "Action contre la Faim"
+      ],
+      "correct": 1,
+      "explication": "Le texte indique un soutien avec Solidarités International concernant la crise humanitaire et les inondations à Gaza.",
+      "theme": "INTERNATIONAL"
+    }
+  ]
+}
