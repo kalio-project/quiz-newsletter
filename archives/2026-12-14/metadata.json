@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Vers un nouveau 17 octobre ?",
+  "date": "14/12/2026",
+  "img": "archives/2026-12-14/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel dirigeant international Emmanuel Macron affirme-t-il avoir appelé avant le sommet du G20 pour insister sur le soutien à l'Ukraine ?",
+      "options": [
+        "Vladimir Poutine",
+        "Donald Trump",
+        "Volodymyr Zelensky",
+        "Sébastien Lecornu"
+      ],
+      "correct": 1,
+      "explication": "Emmanuel Macron affirme avoir appelé Donald Trump avant le sommet du G20 pour insister sur le soutien à apporter à l'Ukraine.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel bilan humain a été recensé suite au séisme survenu dans le nord-ouest de la Chine ce lundi matin ?",
+      "options": [
+        "12 morts et 30 blessés",
+        "61 morts et une centaine de blessés",
+        "120 morts et 500 blessés",
+        "Aucune victime, seulement des dégâts matériels"
+      ],
+      "correct": 1,
+      "explication": "61 personnes sont mortes et une centaine d'autres ont été blessées dans un séisme dans le nord-ouest de la Chine.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quelle décision la Commission européenne a-t-elle prise concernant la France et les réseaux sociaux ?",
+      "options": [
+        "Elle oblige la fermeture de tous les réseaux sociaux pour les adultes",
+        "Elle autorise la France à interdire certains réseaux sociaux aux moins de 15 ans",
+        "Elle interdit l'utilisation de TikTok pour les fonctionnaires",
+        "Elle supprime les taxes sur les entreprises de la tech"
+      ],
+      "correct": 1,
+      "explication": "La Commission européenne autorise la France à interdire certains réseaux sociaux aux moins de 15 ans, comme le souhaite Emmanuel Macron.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel est le montant de la prime de Noël versée à partir de ce mardi pour une personne seule bénéficiant des minima sociaux concernés ?",
+      "options": [
+        "100 €",
+        "152 €",
+        "200 €",
+        "250 €"
+      ],
+      "correct": 1,
+      "explication": "La prime de Noël sera de 152 € pour une personne seule et augmentera en fonction de la composition du foyer.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel article de la Constitution le Premier ministre Sébastien Lecornu a-t-il activé pour faire passer le budget de l'État et de la Sécurité sociale ?",
+      "options": [
+        "L'article 49.3",
+        "L'article 16",
+        "L'article 38",
+        "L'article 40"
+      ],
+      "correct": 0,
+      "explication": "Le Premier ministre Sébastien Lecornu a activé l’article 49.3 de la Constitution pour rejeter les motions de censure et faire passer le budget.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Qui est devenue la nouvelle doyenne de l'humanité à l'âge de 116 ans après le décès d'Ethel Caterham ?",
+      "options": [
+        "Marie Brémont",
+        "Naomi Whitehead",
+        "Lucile Randon",
+        "Jeanne Calment"
+      ],
+      "correct": 1,
+      "explication": "Après le décès de la Britannique Ethel Caterham, Naomi Whitehead devient la nouvelle doyenne de l'humanité à l’âge de 116 ans.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel nouveau traitement va être testé au CHU de Limoges pour lutter contre l'anévrisme cérébral ?",
+      "options": [
+        "Un vaccin contre la rupture des artères",
+        "Des implants recouverts de cellules pour aider l'artère à cicatriser",
+        "Une radiothérapie ciblée par laser",
+        "Un médicament anti-inflammatoire biologique"
+      ],
+      "correct": 1,
+      "explication": "Les médecins du CHU de Limoges vont tester des implants recouverts de cellules, conçus pour aider l'artère à cicatriser durablement.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quelle est la date de la nouvelle manifestation d'ampleur qui est appelée sur les réseaux sociaux, notamment le premier jour des vacances de Noël ?",
+      "options": [
+        "Le 1er décembre",
+        "Le 17 octobre",
+        "Le 19 décembre",
+        "Le 1er janvier"
+      ],
+      "correct": 2,
+      "explication": "De nombreuses personnes appellent à manifester le samedi 19 décembre, le premier jour des vacances de Noël.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel parti politique ou mouvement rejoint officiellement Jean-Luc Mélenchon pour la présidentielle de 2027 ?",
+      "options": [
+        "Le Parti Socialiste",
+        "Les Républicains",
+        "Les écologistes",
+        "Le Rassemblement National"
+      ],
+      "correct": 2,
+      "explication": "Les écologistes rejoignent officiellement le candidat LFI Jean-Luc Mélenchon pour la présidentielle de 2027.",
+      "theme": "ENVIRONNEMENT"
+    },
+    {
+      "q": "Quels services du groupe Meta ont été touchés par des pannes ce lundi matin ?",
+      "options": [
+        "TikTok, Snapchat et X",
+        "Instagram, Facebook et WhatsApp",
+        "Netflix, YouTube et Prime Video",
+        "Gmail, Google Maps et Drive"
+      ],
+      "correct": 1,
+      "explication": "Instagram, Facebook et WhatsApp ont été touchés par des pannes ce lundi matin, désormais résolues.",
+      "theme": "TECH / SCIENCE"
+    }
+  ]
+}

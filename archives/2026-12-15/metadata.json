@@ -1,0 +1,127 @@
+{
+  "titre": "🚨CNews va devoir payer 650 000 € d’amendes",
+  "date": "15/12/2026",
+  "img": "archives/2026-12-15/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel montant total des deux nouvelles amendes CNews doit-elle payer selon l'Arcom ?",
+      "options": [
+        "250 000 €",
+        "400 000 €",
+        "650 000 €",
+        "1,5 million €"
+      ],
+      "correct": 2,
+      "explication": "L'Arcom a infligé deux nouvelles amendes d'un montant total de 650 000 euros à CNews.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Qui est décédé ce lundi à l'âge de 94 ans, entraînant un deuil national de 3 jours décrété par le président Lula ?",
+      "options": [
+        "Bart De Wever",
+        "Raoni",
+        "Ginette Kolinka",
+        "Bally Bagayoko"
+      ],
+      "correct": 1,
+      "explication": "Raoni, chef indigène et défenseur de l'Amazonie, est mort à 94 ans et le président brésilien a décrété 3 jours de deuil.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel Premier ministre a vu sa démission acceptée par le roi Philippe de Belgique après un échec sur sa politique budgétaire ?",
+      "options": [
+        "Emmanuel Grégoire",
+        "Bart De Wever",
+        "Vincent Bolloré",
+        "Xenia Fedorova"
+      ],
+      "correct": 1,
+      "explication": "Le roi belge Philippe a accepté la démission du Premier ministre conservateur Bart De Wever.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quelle technologie a récemment été autorisée par l'Union européenne sous supervision humaine obligatoire ?",
+      "options": [
+        "Les billets d'euros illustrés par des oiseaux",
+        "La conduite semi-autonome de Tesla",
+        "Les tickets-restaurant en supermarché",
+        "Les battles d'aura lycéennes"
+      ],
+      "correct": 1,
+      "explication": "La conduite semi-autonome de Tesla a été autorisée par l'Union européenne, nécessitant toujours un conducteur au volant.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quels éléments illustreront les futurs billets d'euros qui entreront en circulation vers 2030 ?",
+      "options": [
+        "Des personnalités politiques européennes",
+        "Des monuments historiques célèbres",
+        "Des oiseaux, des fleuves et des institutions européennes",
+        "Des paysages tropicaux d'Amazonie"
+      ],
+      "correct": 2,
+      "explication": "Les futurs billets d'euros seront illustrés par des oiseaux, des fleuves et des institutions européennes.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel mot a vu ses recherches le plus augmenter sur le dictionnaire en ligne Le Robert en 2026 ?",
+      "options": [
+        "Coercitif",
+        "Prompter",
+        "Aura",
+        "Débrancher"
+      ],
+      "correct": 2,
+      "explication": "“Aura” est le mot dont les recherches ont le plus augmenté sur le dictionnaire en ligne Le Robert en 2026.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quelle actrice de la série 'Emily in Paris' a vu sa statue de cire dévoilée au musée Grévin ?",
+      "options": [
+        "Xenia Fedorova",
+        "Ginette Kolinka",
+        "Lily Collins",
+        "Hélène Kolinka"
+      ],
+      "correct": 2,
+      "explication": "La statue de cire de Lily Collins, actrice d'Emily in Paris, a été dévoilée au musée Grévin.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Pourquoi la famille de Ginette Kolinka s'oppose-t-elle à la présence du RN lors de l'hommage national ?",
+      "options": [
+        "Parce que le RN a voté contre les tickets-restaurant",
+        "Parce qu'elle considère cette présence comme un outrage à sa mémoire",
+        "Parce que la cérémonie a lieu à Saint-Denis",
+        "Parce que la famille soutient l'Arcom"
+      ],
+      "correct": 1,
+      "explication": "Selon sa famille, la présence du RN à l'hommage national de Ginette Kolinka serait un outrage à sa mémoire.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Jusqu'en quelle année CNews dispose-t-elle actuellement d'une autorisation de diffusion ?",
+      "options": [
+        "2026",
+        "2030",
+        "2035",
+        "2050"
+      ],
+      "correct": 2,
+      "explication": "Pour l'heure, la chaîne CNews dispose d'une autorisation de diffusion jusqu'en 2035.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quelle bonne nouvelle concerne un chat perdu il y a 11 ans ?",
+      "options": [
+        "Il a été retrouvé grâce à une puce électronique lue chez le vétérinaire",
+        "Il a participé à une série télévisée à succès",
+        "Il a été nommé mascotte du musée Grévin",
+        "Il a traversé l'Atlantique en autonomie"
+      ],
+      "correct": 0,
+      "explication": "Une association l'a emmené chez le vétérinaire, où sa puce électronique a permis de l'identifier pour le rendre à sa propriétaire.",
+      "theme": "SOCIÉTÉ"
+    }
+  ]
+}
