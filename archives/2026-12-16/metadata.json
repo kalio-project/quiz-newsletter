@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Ce qui change pour vous avec le Budget 2027",
+  "date": "16/12/2026",
+  "img": "archives/2026-12-16/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel événement démographique marquant a été relevé pour la première fois en France en 2025 par l’Ined ?",
+      "options": [
+        "Les naissances ont dépassé les décès",
+        "Les plus de 65 ans sont presque aussi nombreux que les moins de 20 ans",
+        "La population a baissé de 1 million d'habitants",
+        "L'émigration a dépassé l'immigration"
+      ],
+      "correct": 1,
+      "explication": "Selon l'Ined, les plus de 65 ans sont presque aussi nombreux que les moins de 20 ans pour la première fois en France, et les décès ont dépassé les naissances.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Comment le gouvernement prévoit-il d'adopter définitivement le budget 2027 ?",
+      "options": [
+        "Par un vote unanime à l'Assemblée nationale",
+        "Par référendum",
+        "En utilisant l'article 49.3 faute de majorité",
+        "Par décret présidentiel sans passer par le Parlement"
+      ],
+      "correct": 2,
+      "explication": "Faute de majorité à l'Assemblée, le gouvernement a choisi d'utiliser l'article 49.3 pour faire adopter le budget 2027.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quel changement fiscal est prévu pour les pensions de retraite de base au 1er janvier 2027 ?",
+      "options": [
+        "Elles baisseront de 2 %",
+        "Elles augmenteront de 1,8 % au rythme de l'inflation",
+        "Elles seront totalement exonérées d'impôts",
+        "Elles seront gelées"
+      ],
+      "correct": 1,
+      "explication": "Les pensions de base augmenteront de 1,8 % au 1er janvier 2027 au rythme de l'inflation.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel pays représenté par le film 'Minotaure' a été présélectionné pour les Oscars 2027 dans la catégorie du meilleur film international ?",
+      "options": [
+        "La Russie",
+        "La France",
+        "Le Canada",
+        "L'Ukraine"
+      ],
+      "correct": 1,
+      "explication": "Le film 'Minotaure', réalisé par le Russe Andreï Zviaguintsev, représente la France et a été présélectionné pour les Oscars 2027.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quelle initiative solidaire a mené le footballeur Rayan Cherki avec l'association 'Aider son prochain' ?",
+      "options": [
+        "Il a financé un hôpital pédiatrique à Lyon",
+        "Il a invité des jeunes suivis en cancérologie pédiatrique à Manchester pour un match",
+        "Il a fait un don de 1 million d'euros pour la recherche contre le cancer",
+        "Il a organisé un tournoi caritatif à Paris"
+      ],
+      "correct": 1,
+      "explication": "Rayan Cherki a invité à Manchester des jeunes suivis en cancérologie pédiatrique ou hospitalisés à Lyon pour assister à un match de Manchester City.",
+      "theme": "SPORT"
+    },
+    {
+      "q": "Quel nouveau type de données pourra désormais être inscrit dans un fichier national suite à une modification de la justice ?",
+      "options": [
+        "L'ADN des victimes de crimes non élucidés",
+        "Les empreintes digitales des mineurs délinquants",
+        "Les adresses IP des pirates informatiques",
+        "Les historiques bancaires des personnes suspectées de fraude"
+      ],
+      "correct": 0,
+      "explication": "L'ADN des victimes de crimes non élucidés pourra désormais être inscrit dans un fichier national d'empreintes génétiques.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Combien de prisonniers au total doivent être échangés dans le cadre du plus grand échange entre la Russie et l’Ukraine ?",
+      "options": [
+        "1 000 prisonniers",
+        "3 404 prisonniers",
+        "5 200 prisonniers",
+        "7 500 prisonniers"
+      ],
+      "correct": 1,
+      "explication": "Au total, 3 404 prisonniers doivent être échangés, soit 1 702 de chaque côté.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel montant maximum les parents et grands-parents pourront-ils donner en 2027 à leurs descendants sans impôt grâce à un dispositif spécifique ?",
+      "options": [
+        "32 000 euros",
+        "50 000 euros",
+        "70 000 euros",
+        "100 000 euros"
+      ],
+      "correct": 1,
+      "explication": "En 2027, les parents et grands-parents pourront donner jusqu'à 70 000 euros (contre 32 000 euros auparavant) sans impôt.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel pays a rejoint le Canada et le Mexique pour annoncer un partenariat stratégique au G20 concernant les minéraux critiques et la sécurité ?",
+      "options": [
+        "La France",
+        "Le Royaume-Uni",
+        "Le Brésil",
+        "L'Allemagne"
+      ],
+      "correct": 2,
+      "explication": "Le Canada, le Brésil et le Mexique ont annoncé un partenariat stratégique en marge du sommet du G20 aux États-Unis.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Selon le Centre d'analyse et d'opérations maritimes, à quel phénomène l'Europe fait-elle face ?",
+      "options": [
+        "Une pénurie de médicaments",
+        "Un 'tsunami de cocaïne'",
+        "Une crise migratoire sans précédent en Méditerranée",
+        "Une cyberattaque massive"
+      ],
+      "correct": 1,
+      "explication": "L'Europe fait face à un 'tsunami de cocaïne', avec des centaines de tonnes entrées sur le territoire faute de moyens d'interception suffisants.",
+      "theme": "SOCIÉTÉ"
+    }
+  ]
+}
