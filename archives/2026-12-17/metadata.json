@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Affaire Epstein : Trump s’oppose à une loi pour plus de transparence",
+  "date": "17/12/2026",
+  "img": "archives/2026-12-17/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "À quelle date est prévu l'examen du pourvoi en cassation de Marine Le Pen dans l'affaire des assistants parlementaires du FN ?",
+      "options": [
+        "Le 1er mars",
+        "Le 4 mars",
+        "Le 1er avril",
+        "Le 18 janvier"
+      ],
+      "correct": 1,
+      "explication": "Le pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars, avec une décision attendue environ 4 semaines plus tard.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quelle modification majeure du Code civil a été définitivement adoptée par le Parlement français concernant le mariage ?",
+      "options": [
+        "L'interdiction du mariage pour les mineurs",
+        "La fin de l'obligation du port du nom de l'époux",
+        "La mise en fin au 'devoir conjugal' (obligation d'avoir des relations sexuelles)",
+        "La simplification de la procédure de divorce par consentement mutuel"
+      ],
+      "correct": 2,
+      "explication": "Une proposition de loi visant à mettre fin au 'devoir conjugal' a été définitivement adoptée, précisant que le mariage n'oblige pas à avoir des relations sexuelles.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quel type de réseaux sociaux pourrait être interdit aux moins de 15 ans dès le 1er avril en France ?",
+      "options": [
+        "Ceux qui nécessitent un abonnement payant",
+        "Ceux qui ont au moins une fonctionnalité jugée addictive pour les mineurs",
+        "Uniquement les plateformes de streaming vidéo",
+        "Tous les réseaux sociaux sans exception"
+      ],
+      "correct": 1,
+      "explication": "L'interdiction vise les réseaux sociaux qui ont au moins une fonctionnalité jugée addictive pour les mineurs, comme le scrolling infini ou les notifications non sollicitées.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quel pays a reconnu avoir touché 'par erreur' une installation des Nations unies en Syrie, tuant 4 Casques bleus népalais ?",
+      "options": [
+        "La Syrie",
+        "Les États-Unis",
+        "Israël",
+        "La Chine"
+      ],
+      "correct": 2,
+      "explication": "L'armée israélienne a reconnu avoir touché 'par erreur' une installation de l'ONU dans le sud de la Syrie, tuant 4 Casques bleus népalais.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel est l'objectif principal du premier traité de libre-échange signé entre l'Union européenne et l'Inde ?",
+      "options": [
+        "Faciliter l'immigration entre l'UE et l'Inde",
+        "Mieux se protéger face à la concurrence chinoise et aux droits de douane de Donald Trump",
+        "Créer une monnaie commune",
+        "Uniformiser les systèmes éducatifs"
+      ],
+      "correct": 1,
+      "explication": "L'UE et l'Inde ont signé un traité prévoyant une baisse des droits de douane pour mieux résister à la concurrence chinoise et aux droits de douane de Donald Trump.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Comment se nomme le test de dépistage précoce de plusieurs cancers autorisé par les États-Unis pour les adultes de plus de 50 ans ?",
+      "options": [
+        "CancerDetect",
+        "OncoTest",
+        "Galleri",
+        "BloodScan"
+      ],
+      "correct": 2,
+      "explication": "Le test sanguin autorisé se nomme Galleri et permet de repérer des cancers avant même l'apparition des premiers symptômes.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Quelle action Donald Trump a-t-il prise concernant la loi visant à révéler davantage de documents sur l'affaire Epstein ?",
+      "options": [
+        "Il l'a signée immédiatement",
+        "Il a opposé son veto quelques minutes avant sa promulgation",
+        "Il l'a modifiée pour l'élargir",
+        "Il a demandé son adoption par référendum"
+      ],
+      "correct": 1,
+      "explication": "Donald Trump a bloqué la loi en y opposant son veto juste avant sa promulgation, estimant qu'elle pourrait contraindre le gouvernement à transmettre des documents classifiés.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Que permet de consulter la plateforme Parcoursup depuis son ouverture ce jeudi ?",
+      "options": [
+        "Les résultats d'admission définitifs",
+        "Les 25 000 formations proposées pour 2027-2028",
+        "Les notes obtenues au baccalauréat",
+        "Les logements étudiants disponibles"
+      ],
+      "correct": 1,
+      "explication": "La plateforme a ouvert pour permettre de consulter les 25 000 formations proposées pour 2027-2028.",
+      "theme": "ÉDUCATION"
+    },
+    {
+      "q": "Pourquoi Roman Kolinka a-t-il refusé de se rendre à l'hommage national rendu à sa grand-mère Ginette Kolinka ?",
+      "options": [
+        "En raison de désaccords familiaux",
+        "En raison de la présence du Rassemblement National",
+        "À cause de problèmes de santé",
+        "Pour protester contre le gouvernement"
+      ],
+      "correct": 1,
+      "explication": "L'un de ses petits-fils, Roman Kolinka, a refusé de se rendre à l'hommage national en raison de la présence du Rassemblement National.",
+      "theme": "SOCIÉTÉ"
+    },
+    {
+      "q": "Quelle est la particularité principale du test de dépistage précoce des cancers nommé Galleri ?",
+      "options": [
+        "Il nécessite une biopsie douloureuse",
+        "Il s'agit d'un test sanguin ne nécessitant qu'une seule prise de sang",
+        "Il doit être réalisé tous les mois",
+        "Il est réservé aux personnes ayant déjà eu un cancer"
+      ],
+      "correct": 1,
+      "explication": "Le test Galleri est un test sanguin ne nécessitant qu'une seule prise de sang pour repérer des cancers en amont des premiers symptômes.",
+      "theme": "SANTÉ"
+    }
+  ]
+}
