@@ -1,0 +1,127 @@
+{
+  "titre": "🚨Vers une intervention militaire à Cuba ?",
+  "date": "18/12/2026",
+  "img": "archives/2026-12-18/images/img_0.jpg",
+  "questions": [
+    {
+      "q": "Quel pays fait face à de potentielles menaces d'opération militaire de la part des États-Unis ?",
+      "options": [
+        "Le Venezuela",
+        "Cuba",
+        "La Grèce",
+        "Le Mexique"
+      ],
+      "correct": 1,
+      "explication": "Des responsables américains affirment qu'une opération militaire pourrait bientôt avoir lieu à Cuba.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel événement politique américain récent a eu lieu concernant l'affaire Epstein ?",
+      "options": [
+        "Le veto de Donald Trump a été validé",
+        "Le Congrès a voté pour contourner le veto de Donald Trump sur une loi de transparence",
+        "Le ministère de la Justice a publié tous les documents",
+        "Une amnistie générale a été prononcée"
+      ],
+      "correct": 1,
+      "explication": "Le Congrès américain a voté à la quasi-unanimité pour contourner le veto de Donald Trump sur une loi exigeant plus de transparence.",
+      "theme": "POLITIQUE FR"
+    },
+    {
+      "q": "Quelle circonstance aggravante a été retenue par la cour d'appel de Grenoble pour le meurtre de Thomas Perotto ?",
+      "options": [
+        "La préméditation",
+        "Le racisme",
+        "Le grand banditisme",
+        "La récidive"
+      ],
+      "correct": 1,
+      "explication": "La circonstance aggravante de racisme a été retenue, les faits ayant été commis en raison de l'appartenance supposée des victimes à 'la race blanche' et à 'la nation française'.",
+      "theme": "JUSTICE"
+    },
+    {
+      "q": "Selon l'enquête de Disclose, des élèves de lycées français ont aidé l'armée de quel pays ?",
+      "options": [
+        "Les États-Unis",
+        "Israël",
+        "L'Ukraine",
+        "La Turquie"
+      ],
+      "correct": 1,
+      "explication": "Plus de 150 élèves de lycées privés français juifs sous contrat ont aidé l'armée israélienne lors de voyages scolaires.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "À combien s'élève la dette publique française fin septembre ?",
+      "options": [
+        "1 500 milliards d'euros",
+        "2 800 milliards d'euros",
+        "3 631 milliards d'euros",
+        "5 000 milliards d'euros"
+      ],
+      "correct": 2,
+      "explication": "La dette publique française a atteint 3 631 milliards d'euros fin septembre, soit près de 120 % du PIB.",
+      "theme": "ÉCONOMIE"
+    },
+    {
+      "q": "Quel jeu vidéo aura droit à un second concert au Stade de France en juillet 2028 ?",
+      "options": [
+        "Clair Obscur: Expedition 33",
+        "The Legend of Zelda",
+        "Grand Theft Auto VI",
+        "Cyberpunk 2077"
+      ],
+      "correct": 0,
+      "explication": "Le concert des musiques du jeu vidéo 'Clair Obscur: Expedition 33' aura une seconde date au Stade de France.",
+      "theme": "CULTURE"
+    },
+    {
+      "q": "Quelle nouvelle espèce de mammifère terrestre a été découverte aux États-Unis ?",
+      "options": [
+        "Une chauve-souris",
+        "Une musaraigne",
+        "Un écureuil",
+        "Un rongeur aquatique"
+      ],
+      "correct": 1,
+      "explication": "Il s'agit d'une nouvelle espèce de musaraigne baptisée 'miipuvuchi'.",
+      "theme": "TECH / SCIENCE"
+    },
+    {
+      "q": "Quelle bonne nouvelle en matière de santé a été officialisée par la publication d'un décret ?",
+      "options": [
+        "La gratuité totale des médicaments",
+        "Le remboursement des soutiens-gorge adaptés après un cancer du sein",
+        "La hausse des remboursements dentaires",
+        "La gratuité des consultations chez les généralistes"
+      ],
+      "correct": 1,
+      "explication": "Les soutiens-gorge et brassières adaptés après un cancer du sein seront remboursés par la Sécurité sociale.",
+      "theme": "SANTÉ"
+    },
+    {
+      "q": "Où les États-Unis auraient-ils proposé au président cubain de s'exiler selon le New York Times ?",
+      "options": [
+        "En Suisse",
+        "En Turquie",
+        "Au Mexique",
+        "Aux Émirats arabes unis"
+      ],
+      "correct": 1,
+      "explication": "Les États-Unis auraient proposé au président de Cuba de s'exiler en Turquie.",
+      "theme": "INTERNATIONAL"
+    },
+    {
+      "q": "Quel type de rassemblement a été proposé par la préfecture à Paris pour les manifestations du samedi contre la vie chère ?",
+      "options": [
+        "Un défilé entre République et Nation",
+        "Un rassemblement statique entre Nation et la porte de Vincennes",
+        "Une marche vers l'Assemblée nationale",
+        "Un sit-in devant le ministère de l'Économie"
+      ],
+      "correct": 1,
+      "explication": "La préfecture propose un rassemblement statique entre Nation et la porte de Vincennes après l'interdiction du parcours initial.",
+      "theme": "SOCIÉTÉ"
+    }
+  ]
+}
